@@ -74,6 +74,17 @@ const config = {
         ],
     ],
 
+    themes: [
+        [
+            require.resolve('@easyops-cn/docusaurus-search-local'),
+            {
+                hashed: true,
+                language: ['zh', 'en'],
+                indexBlog: false,
+                docsRouteBasePath: '/',
+            },
+        ],
+    ],
     themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
         ({
@@ -103,15 +114,15 @@ const config = {
                     },
                     {
                         type: 'dropdown',
-                        label: 'Community',
+                        label: '大模型',
                         position: 'left',
                         items: [
                             {
-                                label: 'Facebook',
+                                label: 'AI Agent',
                                 href: 'https://www.facebook.com',
                             },
                             {
-                                label: 'Baidu',
+                                label: 'Harness工程',
                                 href: 'https://www.baidu.com',
                             }
                             // ... more items
@@ -119,11 +130,6 @@ const config = {
                     },
                     {
                         type: 'search',
-                        position: 'right',
-                    },
-                    {
-                        href: 'https://github.com/facebook/docusaurus',
-                        label: 'GitHub',
                         position: 'right',
                     },
                 ],
@@ -136,48 +142,7 @@ const config = {
                     height: 38,
                 },
                 style: 'light',
-                links: [
-                    {
-                        title: 'Docs',
-                        items: [
-                            {
-                                label: 'Tutorial',
-                                to: '/docs/intro',
-                            },
-                        ],
-                    },
-                    {
-                        title: 'Community',
-                        items: [
-                            {
-                                label: 'Stack Overflow',
-                                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-                            },
-                            {
-                                label: 'Discord',
-                                href: 'https://discordapp.com/invite/docusaurus',
-                            },
-                            {
-                                label: 'X',
-                                href: 'https://x.com/docusaurus',
-                            },
-                        ],
-                    },
-                    {
-                        title: 'More',
-                        items: [
-                            {
-                                label: 'Blog',
-                                to: '/blog',
-                            },
-                            {
-                                label: 'GitHub',
-                                href: 'https://github.com/facebook/docusaurus',
-                            },
-                        ],
-                    },
-                ],
-                copyright: `Copyright © ${new Date().getFullYear()} StarMap, Inc. Built with Docusaurus.`,
+                copyright: `Copyright © ${new Date().getFullYear()} StarMap, All rights reserved. Built with Docusaurus.`,
             },
             prism: {
                 theme: prismThemes.github,
