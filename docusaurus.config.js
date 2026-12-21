@@ -18,9 +18,9 @@ const config = {
     favicon: 'img/favicon.ico',
 
     // 域名
-    url: 'https://your-docusaurus-site.example.com',
+    url: 'https://liqiaozi.github.io',
     // 上下文路径
-    baseUrl: '/',
+    baseUrl: '/starmap/',
 
     future: {
         v4: true, // Improve compatibility with the upcoming Docusaurus v4
@@ -50,7 +50,7 @@ const config = {
                     // Please change this to your repo.
                     // Remove this to remove the "edit this page" links.
                     editUrl:
-                        'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+                        'https://github.com/liqiaozi/starmap/tree/main/',
                 },
                 blog: {
                     showReadingTime: true,
@@ -61,7 +61,7 @@ const config = {
                     // Please change this to your repo.
                     // Remove this to remove the "edit this page" links.
                     editUrl:
-                        'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+                        'https://github.com/liqiaozi/starmap/tree/main/',
                     // Useful options to enforce blogging best practices
                     onInlineTags: 'warn',
                     onInlineAuthors: 'warn',
@@ -119,11 +119,11 @@ const config = {
                         items: [
                             {
                                 label: 'AI Agent',
-                                href: 'https://www.facebook.com',
+                                href: 'https://github.com/liqiaozi/starmap',
                             },
                             {
                                 label: 'Harness工程',
-                                href: 'https://www.baidu.com',
+                                href: 'https://github.com/liqiaozi/starmap',
                             }
                             // ... more items
                         ],
