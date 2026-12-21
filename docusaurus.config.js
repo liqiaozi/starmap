@@ -47,10 +47,7 @@ const config = {
             ({
                 docs: {
                     sidebarPath: './sidebars.js',
-                    // Please change this to your repo.
-                    // Remove this to remove the "edit this page" links.
-                    editUrl:
-                        'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+                    showLastUpdateTime: true
                 },
                 blog: {
                     showReadingTime: true,
@@ -118,8 +115,15 @@ const config = {
                         position: 'left',
                         items: [
                             {
-                                label: 'AI Agent',
-                                href: 'https://www.facebook.com',
+                                type: 'docSidebar',
+                                label: 'Agent',
+                                sidebarId: 'agentSidebar'
+                            },
+                            {
+                                type: 'docSidebar',
+                                label: 'Tutorial',
+                                sidebarId: 'tutorialSidebar'
+
                             },
                             {
                                 label: 'Harness工程',

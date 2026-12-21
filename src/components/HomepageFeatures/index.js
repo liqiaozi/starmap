@@ -4,32 +4,29 @@ import styles from './styles.module.css';
 
 const FeatureList = [
     {
-        title: 'Easy to Use',
+        title: '知识沉淀',
         Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
         description: (
             <>
-                Docusaurus was designed from the ground up to be easily installed and
-                used to get your website up and running quickly.
+                在学习与实践中积累经验，打磨扎实的技术内功
             </>
         ),
     },
     {
-        title: 'Focus on What Matters',
+        title: '分享&开放',
         Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
         description: (
             <>
-                Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-                ahead and move your docs into the <code>docs</code> directory.
+                将思考与解决方案开源共享，助力他人，也照亮自己
             </>
         ),
     },
     {
-        title: 'Powered by React',
+        title: '成长提升',
         Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
         description: (
             <>
-                Extend or customize your website layout by reusing React. Docusaurus can
-                be extended while reusing the same header and footer.
+                持续迭代自我，在技术更新、业务演进中不断成长
             </>
         ),
     },
