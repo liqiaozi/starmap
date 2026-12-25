@@ -1,23 +1,410 @@
 /**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
+ * 首页样式：对齐 docs.iota.org 首页内容区的视觉结构。
+ * 颜色与字体通过 custom.css 中的全局变量控制，自动适配明/暗色主题。
  */
 
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
+.pageWrapper {
+  overflow: hidden;
+  padding-bottom: 4rem;
+}
+
+/* ---------- Hero ---------- */
+.heroContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  max-width: 1150px;
+  height: 340px;
+  margin: 4rem auto;
+  padding: 0;
   position: relative;
   overflow: hidden;
+  border-radius: 2rem;
+  text-align: center;
+  background-image: url('../../static/img/home/hero_bg_light.png');
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+[data-theme='dark'] .heroContainer {
+  background-image: url('../../static/img/home/hero_bg_dark.png');
+  background-color: var(--starmap-hero-container);
 }
 
-.buttons {
+.heroText {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 4rem 2rem 0 1rem;
+  word-spacing: 0.2rem;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  line-height: 1.1;
+  color: #000;
+}
+
+[data-theme='dark'] .heroTitle {
+  color: #fff;
+}
+
+.heroSubtitle {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  color: #636870;
+}
+
+[data-theme='dark'] .heroSubtitle {
+  color: #abbdcc;
+}
+
+/* ---------- 卡片网格 ---------- */
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 1150px;
+  margin: 4rem auto;
+  padding: 0;
+}
+
+.cardGridItem {
+  width: 100%;
+}
+
+.card,
+.cardCta {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background-color: var(--starmap-home-card-bg);
+  transition: background-color 0.2s ease-in-out;
+}
+
+[data-theme='dark'] .card {
+  background-color: var(--ifm-background-color-dark);
+}
+
+.cardTitle {
+  display: block;
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  color: #000;
+  text-decoration: none;
+}
+
+[data-theme='dark'] .cardTitle {
+  color: #fff;
+}
+
+.cardTitle:hover {
+  text-decoration: underline;
+}
+
+.cardLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.cardLink {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  color: var(--starmap-card-link);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.cardLink:hover {
+  color: var(--starmap-home-card-title);
+  text-decoration: none;
+}
+
+[data-theme='dark'] .cardLink {
+  color: var(--starmap-home-card-bg);
+}
+
+[data-theme='dark'] .cardLink:hover {
+  color: var(--starmap-ghost-white);
+}
+
+.cardLinkArrow {
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+  color: var(--ifm-color-primary);
+  transition: color 0.2s ease-in-out;
+}
+
+/* ---------- CTA 卡片 ---------- */
+.cardCta {
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+  background-image: url('../../static/img/home/card_light_bg.svg');
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+[data-theme='dark'] .cardCta {
+  background-color: var(--ifm-background-color-dark);
+  background-image: url('../../static/img/home/card_dark_bg.svg');
+}
+
+.cardCtaTitle {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  line-height: 1.75rem;
+  color: var(--starmap-home-card-title);
+}
+
+[data-theme='dark'] .cardCtaTitle {
+  color: var(--starmap-ghost-white);
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: 0.625rem 1.25rem;
+  border-radius: 9999px;
+  background: var(--starmap-cta-button);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.ctaButton:hover {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+/* ---------- 区块标题 ---------- */
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 2.5rem;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sectionSubtitle {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  color: var(--starmap-gray-80);
+}
+
+[data-theme='dark'] .sectionSubtitle {
+  color: var(--starmap-gray);
+}
+
+/* ---------- Why 区块 ---------- */
+.why {
+  display: grid;
+  grid-template-columns: 2fr 4fr;
+  gap: 1rem 0.5rem;
+  width: 100%;
+  max-width: 1162px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+
+.whyImgCard {
   display: flex;
   align-items: center;
   justify-content: center;
+  border-radius: 35px;
+  background-color: var(--starmap-home-card-bg);
+}
+
+[data-theme='dark'] .whyImgCard {
+  background-color: var(--ifm-background-color-dark);
+}
+
+.whyImgCard img {
+  max-width: 100%;
+  height: 90%;
+}
+
+.whyCards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  max-width: 772px;
+}
+
+.whyCard {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.5rem;
+  padding: 1.7rem;
+  border-radius: 36px;
+  background-color: var(--starmap-ghost-white);
+  color: var(--starmap-dark-navy);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.75rem;
+  letter-spacing: -0.04em;
+  text-align: left;
+}
+
+[data-theme='dark'] .whyCard {
+  background-color: var(--ifm-background-color-dark);
+  color: #fff;
+}
+
+.whyCard svg {
+  width: 32px;
+  height: 32px;
+}
+
+.whyCard span {
+  max-width: 19rem;
+}
+
+.whyIconPath {
+  stroke: #000;
+}
+
+[data-theme='dark'] .whyIconPath {
+  stroke: #c0deff;
+}
+
+/* ---------- 双栏段落列表 ---------- */
+.twoColParagraph {
+  display: flex;
+  flex-direction: column;
+  max-width: 1162px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+
+.twoColItem {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  padding: 2.5rem 0;
+  border-bottom: solid 1px var(--starmap-gray);
+}
+
+.twoColItem:last-child {
+  border-bottom: none;
+}
+
+.twoColItem span {
+  flex: 4;
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 2.125rem;
+  letter-spacing: -0.04em;
+  text-align: left;
+}
+
+.twoColItem p {
+  flex: 8;
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.6875rem;
+  letter-spacing: -0.02em;
+  text-align: left;
+  color: var(--starmap-gray-80);
+}
+
+[data-theme='dark'] .twoColItem {
+  border-bottom-color: rgba(247, 247, 248, 0.1);
+}
+
+[data-theme='dark'] .twoColItem p {
+  color: var(--starmap-gray);
+}
+
+/* ---------- 响应式 ---------- */
+@media screen and (max-width: 996px) {
+  .heroContainer {
+    max-width: 800px;
+    height: 300px;
+    margin: 4rem 1rem;
+  }
+
+  .heroText {
+    padding-top: 4rem;
+  }
+
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 800px;
+  }
+
+  .sectionHeader {
+    margin: 4rem auto;
+  }
+
+  .why {
+    grid-template-columns: 1fr;
+    max-width: 382px;
+  }
+
+  .whyCards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .heroContainer {
+    max-width: 500px;
+    height: auto;
+    min-height: 300px;
+    margin: 4rem 1rem;
+  }
+
+  .heroText {
+    gap: 0.75rem;
+    padding: 2.5rem 1rem 0;
+  }
+
+  .heroTitle {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+
+  .cardGrid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    max-width: 500px;
+  }
+
+  .twoColItem {
+    flex-direction: column;
+    row-gap: 2rem;
+    padding: 2.5rem 1.5rem;
+  }
 }
