@@ -4,8 +4,38 @@
  * work well for content-centric websites.
  */
 
-/* 首页对齐 docs.iota.org 使用 Inter 字体 */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+/* 自托管 Inter 字体（替代 Google Fonts，避免外网依赖） */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../../static/fonts/inter/inter-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../../static/fonts/inter/inter-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../../static/fonts/inter/inter-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../../static/fonts/inter/inter-700.woff2') format('woff2');
+}
 
 /* You can override the default Infima variables here. */
 :root {
@@ -33,6 +63,21 @@
   --starmap-hero-container: #1a1e23;
   --starmap-gray: #abbdcc;
   --starmap-gray-80: #636870;
+
+  /* 首页排版层级（字号 / 行高） */
+  --starmap-fs-display: 3rem;
+  --starmap-fs-h2: 2rem;
+  --starmap-fs-h3: 1.25rem;
+  --starmap-fs-lead: 1.25rem;
+  --starmap-fs-body: 1rem;
+  --starmap-fs-sm: 0.875rem;
+
+  --starmap-lh-display: 1.1;
+  --starmap-lh-h2: 1.25;
+  --starmap-lh-h3: 1.5rem;
+  --starmap-lh-lead: 1.75rem;
+  --starmap-lh-body: 1.6;
+  --starmap-lh-sm: 1.25rem;
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */

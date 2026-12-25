@@ -20,7 +20,7 @@
   padding: 0;
   position: relative;
   overflow: hidden;
-  border-radius: 2rem;
+  border-radius: 1rem;
   text-align: center;
   background-image: url('../../static/img/home/hero_bg_light.png');
   background-position: bottom;
@@ -45,8 +45,8 @@
 }
 
 .heroTitle {
-  font-size: 3rem;
-  line-height: 1.1;
+  font-size: var(--starmap-fs-display);
+  line-height: var(--starmap-lh-display);
   color: #000;
 }
 
@@ -56,8 +56,8 @@
 
 .heroSubtitle {
   margin: 0;
-  font-size: 1.5rem;
-  line-height: 2rem;
+  font-size: var(--starmap-fs-lead);
+  line-height: var(--starmap-lh-lead);
   color: #636870;
 }
 
@@ -97,9 +97,9 @@
 .cardTitle {
   display: block;
   margin-bottom: 1.5rem;
-  font-size: 1.25rem;
-  font-weight: 700;
-  line-height: 1.5rem;
+  font-size: var(--starmap-fs-h3);
+  font-weight: 400;
+  line-height: var(--starmap-lh-h3);
   color: #000;
   text-decoration: none;
 }
@@ -123,9 +123,9 @@
   display: flex;
   align-items: center;
   gap: 0.25rem;
-  font-size: 0.875rem;
+  font-size: var(--starmap-fs-sm);
   font-weight: 500;
-  line-height: 1.25rem;
+  line-height: var(--starmap-lh-sm);
   color: var(--starmap-card-link);
   text-decoration: none;
   transition: color 0.2s ease-in-out;
@@ -172,8 +172,9 @@
 
 .cardCtaTitle {
   margin-bottom: 1rem;
-  font-size: 1.2rem;
-  line-height: 1.75rem;
+  font-size: var(--starmap-fs-h3);
+  font-weight: 700;
+  line-height: var(--starmap-lh-h3);
   color: var(--starmap-home-card-title);
 }
 
@@ -187,7 +188,7 @@
   border-radius: 9999px;
   background: var(--starmap-cta-button);
   color: #fff;
-  font-size: 0.875rem;
+  font-size: var(--starmap-fs-sm);
   font-weight: 500;
   text-decoration: none;
 }
@@ -211,15 +212,15 @@
 
 .sectionTitle {
   margin: 0;
-  font-size: 2.5rem;
+  font-size: var(--starmap-fs-h2);
   font-weight: 700;
-  line-height: 1.2;
+  line-height: var(--starmap-lh-h2);
 }
 
 .sectionSubtitle {
   margin: 0;
-  font-size: 1.5rem;
-  line-height: 2rem;
+  font-size: var(--starmap-fs-lead);
+  line-height: var(--starmap-lh-lead);
   color: var(--starmap-gray-80);
 }
 
@@ -270,9 +271,9 @@
   border-radius: 16px;
   background-color: var(--starmap-ghost-white);
   color: var(--starmap-dark-navy);
-  font-size: 1.5rem;
+  font-size: var(--starmap-fs-h3);
   font-weight: 400;
-  line-height: 1.75rem;
+  line-height: var(--starmap-lh-h3);
   letter-spacing: -0.04em;
   text-align: left;
 }
@@ -292,8 +293,8 @@
 }
 
 .whyCardTitle {
-  font-size: 1.25rem;
-  line-height: 1.5rem;
+  font-size: var(--starmap-fs-h3);
+  line-height: var(--starmap-lh-h3);
 }
 
 .whyCardHeader {
@@ -307,8 +308,8 @@
   margin: 0.75rem 0 0;
   padding: 0;
   max-width: 19rem;
-  font-size: 0.9375rem;
-  line-height: 1.5rem;
+  font-size: var(--starmap-fs-sm);
+  line-height: var(--starmap-lh-sm);
   font-weight: 400;
   letter-spacing: 0;
   color: var(--starmap-gray-80);
@@ -349,9 +350,9 @@
 
 .twoColItem span {
   flex: 4;
-  font-size: 2rem;
+  font-size: var(--starmap-fs-h3);
   font-weight: 400;
-  line-height: 2.125rem;
+  line-height: var(--starmap-lh-h3);
   letter-spacing: -0.04em;
   text-align: left;
 }
@@ -359,10 +360,10 @@
 .twoColItem p {
   flex: 8;
   margin: 0;
-  font-size: 1.125rem;
-  font-weight: 500;
-  line-height: 1.6875rem;
-  letter-spacing: -0.02em;
+  font-size: var(--starmap-fs-sm);
+  font-weight: 400;
+  line-height: var(--starmap-lh-sm);
+  letter-spacing: 0;
   text-align: left;
   color: var(--starmap-gray-80);
 }
@@ -420,8 +421,8 @@
   }
 
   .heroTitle {
-    font-size: 2.25rem;
-    line-height: 2.5rem;
+    font-size: var(--starmap-fs-h2);
+    line-height: var(--starmap-lh-h2);
   }
 
   .cardGrid {
