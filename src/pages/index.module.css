@@ -242,7 +242,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 35px;
+  border-radius: 16px;
   background-color: var(--starmap-home-card-bg);
 }
 
@@ -267,7 +267,7 @@
   flex-direction: column;
   row-gap: 1.5rem;
   padding: 1.7rem;
-  border-radius: 36px;
+  border-radius: 16px;
   background-color: var(--starmap-ghost-white);
   color: var(--starmap-dark-navy);
   font-size: 1.5rem;
@@ -289,6 +289,33 @@
 
 .whyCard span {
   max-width: 19rem;
+}
+
+.whyCardTitle {
+  font-size: 1.25rem;
+  line-height: 1.5rem;
+}
+
+.whyCardHeader {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 0.75rem;
+}
+
+.whyCardDesc {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  max-width: 19rem;
+  font-size: 0.9375rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--starmap-gray-80);
+}
+
+[data-theme='dark'] .whyCardDesc {
+  color: var(--starmap-gray);
 }
 
 .whyIconPath {

@@ -78,6 +78,7 @@ const CardGroups = [
 const WhyCards = [
     {
         label: '知识沉淀',
+        description: '在学习与实践中积累经验，打磨扎实的技术内功',
         icon: (
             <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <path
@@ -92,6 +93,7 @@ const WhyCards = [
     },
     {
         label: '分享 & 开放',
+        description: '将思考与解决方案开源共享，助力他人，也照亮自己',
         icon: (
             <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <path d="M12.5664 12H15.5996" className={styles.whyIconPath} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -105,6 +107,7 @@ const WhyCards = [
     },
     {
         label: '成长提升',
+        description: '持续迭代自我，在技术更新、业务演进中不断成长',
         icon: (
             <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <path d="M16 20.0007H7.33333C6.44928 20.0007 5.60143 19.6495 4.97631 19.0243C4.35119 18.3992 4 17.5514 4 16.6673C4 15.7833 4.35119 14.9354 4.97631 14.3103C5.60143 13.6852 6.44928 13.334 7.33333 13.334H8" className={styles.whyIconPath} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -116,6 +119,7 @@ const WhyCards = [
     },
     {
         label: '开放工具链',
+        description: '以开放的工具链与协作方式，让知识在流动中产生更大的价值',
         icon: (
             <svg width="32" height="33" viewBox="0 0 32 33" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <rect x="4.21191" y="5.48926" width="9.42373" height="9.42373" rx="2" className={styles.whyIconPath} strokeWidth="2" />
@@ -230,8 +234,11 @@ function WhySection() {
                 <div className={styles.whyCards}>
                     {WhyCards.map((card) => (
                         <div key={card.label} className={styles.whyCard}>
-                            {card.icon}
-                            <span>{card.label}</span>
+                            <div className={styles.whyCardHeader}>
+                                {card.icon}
+                                <span className={styles.whyCardTitle}>{card.label}</span>
+                            </div>
+                            <p className={styles.whyCardDesc}>{card.description}</p>
                         </div>
                     ))}
                 </div>
