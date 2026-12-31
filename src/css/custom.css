@@ -42,6 +42,9 @@
   --ifm-font-family-base: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto,
     'PingFang SC', 'Microsoft YaHei', sans-serif;
 
+  /* 正文基础字号：默认 16px 偏大，调小 */
+  --ifm-font-size-base: 14.5px;
+
   --ifm-color-primary: #2e8555;
   --ifm-color-primary-dark: #29784c;
   --ifm-color-primary-darker: #277148;

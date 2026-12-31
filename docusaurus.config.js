@@ -40,6 +40,10 @@ const config = {
         locales: ['zh-Hans'],
     },
 
+    markdown: {
+        mermaid: true,
+    },
+
     presets: [
         [
             'classic',
@@ -48,10 +52,6 @@ const config = {
                 docs: {
                     sidebarPath: './sidebars.js',
                     showLastUpdateTime: true,
-                    // Please change this to your repo.
-                    // Remove this to remove the "edit this page" links.
-                    editUrl:
-                        'https://github.com/liqiaozi/starmap/tree/main/',
                 },
                 blog: {
                     showReadingTime: true,
@@ -59,10 +59,6 @@ const config = {
                         type: ['rss', 'atom'],
                         xslt: true,
                     },
-                    // Please change this to your repo.
-                    // Remove this to remove the "edit this page" links.
-                    editUrl:
-                        'https://github.com/liqiaozi/starmap/tree/main/',
                     // Useful options to enforce blogging best practices
                     onInlineTags: 'warn',
                     onInlineAuthors: 'warn',
@@ -85,6 +81,7 @@ const config = {
                 docsRouteBasePath: '/',
             },
         ],
+        '@docusaurus/theme-mermaid',
     ],
     themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
@@ -103,15 +100,9 @@ const config = {
                 items: [
                     {
                         type: 'docSidebar',
-                        label: 'Tutorial',
-                        sidebarId: 'tutorialSidebar',
+                        label: 'Agent',
+                        sidebarId: 'agentSidebar',
                         position: 'left',
-
-                    },
-                    {
-                        label: 'Blog',
-                        to: '/blog',
-                        position: 'left'
                     },
                     {
                         type: 'dropdown',
@@ -119,22 +110,16 @@ const config = {
                         position: 'left',
                         items: [
                             {
-                                type: 'docSidebar',
-                                label: 'Agent',
-                                sidebarId: 'agentSidebar'
+                                type: 'doc',
+                                docId: 'llm-guide/MCP/MCP 技术文档：协议原理与 Java 开发实战',
+                                label: 'MCP',
                             },
-                            {
-                                type: 'docSidebar',
-                                label: 'Tutorial',
-                                sidebarId: 'tutorialSidebar'
-
-                            },
-                            {
-                                label: 'Harness工程',
-                                href: 'https://github.com/liqiaozi/starmap',
-                            }
-                            // ... more items
                         ],
+                    },
+                    {
+                        label: 'Blog',
+                        to: '/blog',
+                        position: 'left',
                     },
                     {
                         type: 'search',
